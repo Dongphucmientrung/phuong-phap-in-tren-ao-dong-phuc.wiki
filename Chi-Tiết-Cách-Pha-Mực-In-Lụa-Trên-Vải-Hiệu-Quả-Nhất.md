@@ -1,4 +1,4 @@
-Bạn đang tìm hiểu hiểu cách pha mực in lụa vì đây là công đoạn quan trọng khi thực hiện in lụa. Vậy đừng bỏ qua chi tiết cách pha mực in lụa trên vải được cập nhật dưới đây nhé! 
+Bạn đang tìm hiểu hiểu cách pha mực in lụa vì đây là công đoạn quan trọng khi thực hiện in lụa. Vậy đừng bỏ qua chi tiết [cách pha mực in lụa trên vải](https://github.com/Dongphucmientrung/phuong-phap-in-tren-ao-dong-phuc/wiki/Chi-Ti%E1%BA%BFt-C%C3%A1ch-Pha-M%E1%BB%B1c-In-L%E1%BB%A5a-Tr%C3%AAn-V%E1%BA%A3i-Hi%E1%BB%87u-Qu%E1%BA%A3-Nh%E1%BA%A5t) được cập nhật dưới đây nhé! 
 
 ## In Lụa Trên Vải
 ✓ Kỹ thuật in lụa được ứng dụng rộng rãi  trên nhiều chất liệu khác nhau như: giấy, vải, nilon, kim loại... Và ứng dụng quan trọng nhất phải kể đến in lụa trên vải. 
